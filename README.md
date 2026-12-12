@@ -65,4 +65,51 @@
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitLab
+![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
+![GA4](https://img.shields.io/badge/Google_Analytics_4-E37400?style=for-the-badge&logo=google-analytics&logoColor=white)
+
+---
+
+### 💻 `whoami.ts`
+
+```typescript
+const nam = {
+  role: "Software Engineer",
+  location: "Da Nang, Vietnam 🇻🇳",
+  fuel: ["Coffee ☕", "Clean Code ✨"],
+  askMeAbout: ["System Architecture", "Next.js", "Flutter", "NestJS"],
+  currentStatus: "Turning complex bugs into undocumented features 🐛",
+  motto: "It works on my machine 🤷‍♂️"
+};
+```
+
+---
+
+### 📊 GitHub Analytics
+
+<div align="center">
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=nhnam2003&show_icons=true&theme=tokyonight&hide_border=true" alt="nhnam2003 GitHub Stats" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nhnam2003&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=nhnam2003&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nhnam2003&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
+</div>
+
+---
+
+### 😂 Random Dev Joke
+
+<div align="center">
+  <img src="https://readme-jokes.vercel.app/api?theme=tokyonight&hideBorder" alt="Jokes Card" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=nhnam2003&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
+</div>
